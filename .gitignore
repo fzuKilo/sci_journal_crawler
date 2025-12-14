@@ -1,0 +1,12 @@
+# Ignore sensitive config
+config.yaml
+
+# Ignore logs directory
+logs/
+
+# Common Python ignores
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
